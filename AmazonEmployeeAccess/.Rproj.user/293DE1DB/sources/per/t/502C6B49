@@ -1,0 +1,27 @@
+{
+    "id": "502C6B49",
+    "path": "~/STAT348/AmazonEmployeeAccess/AmazonEmployeeAccess/PenalizedLogit.R",
+    "project_path": "PenalizedLogit.R",
+    "type": "r_source",
+    "hash": "2107422929",
+    "contents": "",
+    "dirty": false,
+    "created": 1760117858556.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "38,23",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1761766610,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1761766610112,
+    "read_only": false,
+    "read_only_alternatives": []
+}

@@ -1,0 +1,27 @@
+{
+    "id": "57ED9C48",
+    "path": "~/STAT348/AmazonEmployeeAccess/AmazonEmployeeAccess/AmazonKNN.R",
+    "project_path": "AmazonKNN.R",
+    "type": "r_source",
+    "hash": "214303005",
+    "contents": "",
+    "dirty": false,
+    "created": 1761094776825.0,
+    "source_on_save": false,
+    "relative_order": 8,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "44,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1761766608,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1761766608329,
+    "read_only": false,
+    "read_only_alternatives": []
+}
